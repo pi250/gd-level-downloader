@@ -1,0 +1,14 @@
+# Render Blueprint: free web service (plan Free, 0 €)
+services:
+  - type: web
+    name: gd-level-downloader
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: TRUST_PROXY
+        value: "1"
+      - key: NODE_VERSION
+        value: "20"
